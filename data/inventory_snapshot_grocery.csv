@@ -1,0 +1,11 @@
+product_id,product_name,current_stock,lead_time_days,safety_stock_days
+G001,Basmati Rice 5kg,280,10,4
+G002,Cooking Oil 1L,400,7,4
+G003,Paracetamol 500mg (box),330,4,4
+G004,Toothpaste 100g,150,6,4
+G005,Milk Powder 900g,15,12,4
+G006,Hand Sanitizer 250ml,9,5,4
+G007,Tea Bags (100ct),220,9,4
+G008,Antiseptic Cream,65,8,4
+G009,Baby Diapers (pack),20,6,4
+G010,Multivitamin Tablets,120,11,4

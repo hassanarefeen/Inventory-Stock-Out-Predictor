@@ -1,0 +1,9 @@
+product_id,product_name,current_stock,lead_time_days,safety_stock_days
+P001,Wireless Mouse,140,7,3
+P002,USB-C Cable 1m,170,5,3
+P003,Bluetooth Speaker,110,14,3
+P004,Laptop Stand,45,10,3
+P005,Mechanical Keyboard,8,12,3
+P006,Phone Case (Generic),400,6,3
+P007,HDMI Adapter,5,8,3
+P008,Webcam 1080p,65,15,3
